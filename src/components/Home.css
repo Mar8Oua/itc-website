@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Home {
+    background-image: url("src/pictur/Container.png");
+    background-color: #080000;
+    background-size: cover;
+    background-position: center;
+    color: rgba(255, 255, 255, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    gap: 36px;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    line-height: 1.15;
+}
+
+.logo h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -0.5px;
+}
+
+.logo h1:nth-child(2) {
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.logo h1:nth-child(3) {
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.85);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+}
+
+.logo h1:nth-child(3) img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.Home h3 {
+    color: rgba(255, 255, 255, 0.65);
+    font-weight: 300;
+    font-size: 1rem;
+    max-width: 480px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.15s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.red {
+    background-color: #E61707;
+    color: #fff;
+}
+
+.neutral {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(4px);
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: rgba(236, 65, 65, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    min-width: 180px;
+    padding: 22px 28px;
+    border-radius: 12px;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover {
+    border-color: rgba(230, 23, 7, 0.35);
+    transform: translateY(-3px);
+}
+
+.card h2 {
+    font-size: 2.2rem;
+    color: #d65555;
+    font-weight: 600;
+    margin-bottom: 6px;
+    line-height: 1;
+}
+
+.card p {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.55);
+    font-weight: 400;
+}
+
+@media (max-width: 768px) {
+    .Home {
+        padding: 60px 24px;
+        gap: 28px;
+    }
+
+    .logo h1 {
+        font-size: 2rem;
+    }
+
+    .cards {
+        gap: 14px;
+    }
+
+    .card {
+        min-width: 140px;
+        padding: 18px 20px;
+    }
+}
+
